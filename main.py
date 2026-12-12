@@ -15,6 +15,18 @@ chicken dish taste like bistro cooking.
 
 Exact quantities and exact timings are given so the line is a real,
 cookable recipe tonight, not a vague promise.
+
+Why it works, mechanically: skin-down and untouched is the whole
+trick -- the thighs render their own fat into the pan, and that fat
+fries the skin from below until it sets shatteringly crisp; poking
+or flipping early tears the still-soft skin and steams it leathery
+instead. The second half is a sauce built for free: once flipped,
+lemon slices soften and give up acid and aromatic oils while green
+olives leak their brine into the rendered chicken fat, so the brief
+braise emulsifies into glossy, briny pan juices that taste like a
+bistro sauce -- sharp, salty, rich -- with no stock, wine, or butter.
+Salt and acid arrive from the olives and lemon, fat from the chicken,
+so three ingredients cover every axis a fancy sauce normally needs.
 """
 
 import os
